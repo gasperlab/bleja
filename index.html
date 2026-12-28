@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sr-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BLEJA: besplatna igra za PC</title>
+<meta name="description" content="Imaš 15 minuta da stigneš na žurku u Beogradu za Srpsku Novu godinu. Besplatna igra za Windows.">
+<meta property="og:type" content="website"><meta property="og:title" content="BLEJA: besplatna igra za PC"><meta property="og:description" content="Imaš 15 minuta da stigneš na žurku u Beogradu za Srpsku Novu godinu."><meta property="og:url" content="https://gasperlab.github.io/bleja/"><meta property="og:image" content="https://gasperlab.github.io/bleja/deli.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d0424"><link rel="icon" href="ikona.png">
+<style>
+@font-face{font-family:Neon;src:url(neon.ttf);font-display:swap}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#0d0424;color:#f5efff;font:18px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+a{color:#ffb3de}img,video{max-width:100%;height:auto;display:block}
+h2{font:400 38px/1.15 Neon,sans-serif;letter-spacing:.02em;margin:0 0 26px}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}
+.hero{min-height:min(860px,94vh);display:flex;align-items:center;background:linear-gradient(90deg,#0d0424f2 0,#0d0424b0 38%,#0d042400 66%),linear-gradient(0deg,#0d0424 0,#0d042400 26%),url(pozadina.jpg) 50% 30%/cover}
+.hero .w{width:100%;padding-top:40px;padding-bottom:70px}
+.logo{width:min(480px,86vw);margin:0 0 8px -14px}
+.uvod{font-size:23px;line-height:1.42;max-width:470px;margin:0 0 26px}
+.btn{display:inline-block;border:0;cursor:pointer;background:#ffd96a;color:#1a0b35;font:400 27px/1.1 Neon,sans-serif;text-decoration:none;padding:21px 34px;border-radius:14px}
+.btn:hover{background:#ffe59a}.btn:focus-visible,.tih:focus-visible,summary:focus-visible{outline:3px solid #ff6ec7;outline-offset:3px}
+.tih{background:none;border:2px solid #ff6ec7;color:#fff;font:600 17px "Segoe UI",system-ui,sans-serif;padding:14px 22px;border-radius:12px;cursor:pointer}
+.mali{color:#cbbdea;font-size:16px;margin:14px 0 0}
+.tel{display:none}
+section{padding:64px 0}
+.koraci{list-style:none;margin:0;padding:0;counter-reset:k;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.koraci li{counter-increment:k;background:#1a0b3a;border-radius:16px;padding:24px}
+.koraci li::before{content:counter(k);font:400 44px/1 Neon,sans-serif;color:#ff6ec7;display:block;margin-bottom:12px}
+.koraci b{display:block;font-size:20px;margin-bottom:6px}.koraci p{margin:0;color:#dcd1f3}
+kbd{font:600 15px "Segoe UI",system-ui,sans-serif;background:#f5efff;color:#1a0b35;border-radius:6px;padding:2px 9px;white-space:nowrap}
+.plavo{margin-top:18px;background:#1a0b3a;border-radius:16px;padding:26px;display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:center}
+.plavo h3{margin:0 0 8px;font-size:21px}.plavo p{margin:0 0 8px;color:#dcd1f3}
+.crtez{background:#0b5cad;border-radius:8px;padding:18px;color:#fff;font-size:14px;line-height:1.4}
+.crtez strong{font-size:19px;font-weight:400;display:block;margin-bottom:8px}.crtez u{display:inline-block;margin:6px 0 16px;outline:2px solid #ffd96a;outline-offset:4px;border-radius:3px}.crtez span{display:block;width:max-content;margin-left:auto;border:2px solid #fff;padding:5px 14px;outline:2px solid #ffd96a;outline-offset:3px}
+.igra{display:grid;grid-template-columns:320px 1fr;gap:44px;align-items:center}
+.igra video{border-radius:18px;width:100%;aspect-ratio:9/16;background:#000}
+.igra ul{margin:0;padding:0;list-style:none;font-size:20px}.igra li{padding:13px 0;border-bottom:1px solid #35205f}.igra li:last-child{border:0}
+.slike{display:grid;grid-template-columns:1fr 1fr;gap:14px}.slike img{border-radius:12px;width:100%}.slike img:first-child{grid-column:1/-1}
+details{border-bottom:1px solid #35205f;padding:16px 0}summary{cursor:pointer;font-weight:600;font-size:19px}details p{margin:10px 0 0;color:#dcd1f3;max-width:70ch}
+footer{padding:44px 0 60px;color:#a99acb;font-size:15px}
+@media(max-width:820px){.hero{align-items:flex-end;min-height:88vh;background:linear-gradient(0deg,#0d0424 22%,#0d042400 78%),url(pozadina.jpg) 64% 0/auto 74% no-repeat #0d0424}.hero .w{padding-bottom:34px}.koraci,.plavo,.igra{grid-template-columns:1fr}.igra video{max-width:330px;margin:0 auto}.uvod{font-size:20px}section{padding:46px 0}h2{font-size:31px}.slike{grid-template-columns:1fr}}
+.jetel .tel{display:block}.jetel .pc{display:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="hero"><div class="w">
+<h1 style="margin:0"><img class="logo" src="logo.png" alt="BLEJA" width="1000" height="375"></h1>
+<p class="uvod">Imaš 15 minuta da stigneš na žurku u Beogradu za Srpsku Novu godinu. Besplatna igra za kompjuter.</p>
+<div class="pc"><a class="btn preuzmi" href="https://github.com/gasperlab/bleja/releases/latest/download/BLEJA.zip">PREUZMI ZA WINDOWS</a>
+<p class="mali">Besplatno, bez registracije. 234 MB, Windows 10 i 11 (64-bit).</p></div>
+<div class="tel"><button class="btn posalji" type="button">POŠALJI SEBI LINK</button>
+<p class="mali" role="status" id="por">Igra radi samo na kompjuteru sa Windowsom. Pošalji link sebi, pa ga otvori na kompjuteru.</p></div>
+</div></header>
+<main>
+<section id="kako"><div class="w"><h2>KAKO DA JE POKRENEŠ</h2>
+<ol class="koraci"><li><b>Preuzmi</b><p>Klikni na žuto dugme i sačekaj da se <kbd>BLEJA.zip</kbd> preuzme do kraja.</p></li>
+<li><b>Raspakuj</b><p>Desni klik na fajl, pa <kbd>Extract All</kbd> (<kbd>Izdvoji sve</kbd>). Ne pokreći igru iz zipa.</p></li>
+<li><b>Igraj</b><p>Otvori folder <kbd>BLEJA</kbd> i dvaput klikni na <kbd>Bleja.exe</kbd>. Nema instalacije.</p></li></ol>
+<div class="plavo"><div class="crtez" role="img" aria-label="Crtež Windows upozorenja: prvo klikni More info, pa Run anyway"><strong>Windows protected your PC</strong>Microsoft Defender SmartScreen prevented an unrecognized app from starting.<br><u>More info</u><span>Run anyway</span></div>
+<div><h3>Iskočio je plavi prozor?</h3><p>Windows tako upozorava na svaki nov program koji još nije skinulo dovoljno ljudi i koji nema plaćeni digitalni potpis. Naša igra ga nema.</p><p>Klikni <kbd>More info</kbd>, pa <kbd>Run anyway</kbd>.</p><p>Skidaj igru samo sa ove stranice. Ako nisi siguran, prvo je proveri antivirusom.</p></div></div>
+</div></section>
+<section><div class="w igra"><video controls preload="none" playsinline poster="trejler.jpg" src="trejler.mp4"></video>
+<div><h2>ŠTA TE ČEKA</h2><ul><li>Beži od policije i od ogromnog goluba</li><li>Šunjaj se iza sanduka da te ne vide</li><li>Drži kadar dok je ekipa uživo</li><li>Kupi burek i ne preteraj s pićem</li><li>Napravi svog lika: frizura, odeća, dodaci</li><li>Dočekaj vatromet iznad Save</li></ul></div></div></section>
+<section><div class="w"><h2>SLIKE IZ IGRE</h2><div class="slike"><img loading="lazy" src="s1.jpg" alt="Vatromet iznad kule na Savi" width="1280" height="720"><img loading="lazy" src="s2.jpg" alt="Snimanje ekipe telefonom na keju" width="1280" height="720"><img loading="lazy" src="s3.jpg" alt="Trčanje preko prepreka na keju" width="1280" height="720"><img loading="lazy" src="s4.jpg" alt="Pravljenje svog lika" width="1280" height="720"><img loading="lazy" src="s5.jpg" alt="Žurka u klubu" width="1280" height="720"></div></div></section>
+<section><div class="w"><h2>PITANJA</h2>
+<details><summary>Da li je stvarno besplatno?</summary><p>Jeste. Nema plaćanja, reklama ni pravljenja naloga.</p></details>
+<details><summary>Izašla je nova verzija. Šta sad?</summary><p>Preuzmi je sa ove stranice i obriši stari folder. Sačuvani napredak ostaje.</p></details>
+<details><summary>Piše da je fajl oštećen</summary><p>Preuzimanje se verovatno prekinulo. Obriši zip i preuzmi ga ponovo. Treba ti oko 700 MB slobodnog mesta za zip i raspakovanu igru.</p></details>
+<details><summary>Radi li na Macu, Linuxu ili telefonu?</summary><p>Ne. Igra je napravljena za Windows 10 i 11. Na Linuxu možeš da probaš preko Protona, ali to nismo testirali.</p></details>
+<details><summary>Koje su kontrole?</summary><p>WASD za kretanje, miš za gledanje, Shift za trčanje, Space za skok, C ili Ctrl za čučanj, E za razgovor, Tab za telefon, Esc za pauzu.</p></details>
+</div></section></main>
+<footer><div class="w">BLEJA, gasperlab. Pri izradi igre korišćena je veštačka inteligencija. <a href="https://github.com/gasperlab/bleja/issues">Prijavi grešku</a></div></footer>
+<script>
+(function(){var u=navigator.userAgent,t=/Android|iPhone|iPad|iPod|Mobile/i.test(u)||(/Mac/.test(u)&&navigator.maxTouchPoints>1);if(t)document.documentElement.classList.add('jetel');
+var l=location.href.split('#')[0],p=document.getElementById('por');
+document.querySelector('.posalji').addEventListener('click',function(){
+ var kop=function(){if(navigator.clipboard)navigator.clipboard.writeText(l).then(function(){p.textContent='Link je kopiran. Pošalji ga sebi, pa ga otvori na kompjuteru.'},function(){p.textContent='Otvori na kompjuteru: '+l});else p.textContent='Otvori na kompjuteru: '+l};
+ if(navigator.share)navigator.share({title:'BLEJA',text:'BLEJA, besplatna igra za PC. Otvori na kompjuteru:',url:l}).catch(function(e){if(e.name!=='AbortError')kop()});else kop()});
+document.querySelector('.preuzmi').addEventListener('click',function(){setTimeout(function(){document.getElementById('kako').scrollIntoView()},900)})})();
+</script></body></html>
